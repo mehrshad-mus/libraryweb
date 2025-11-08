@@ -34,7 +34,7 @@ export default async function Home() {
             <footer className="w-full h-50 mt-15 flex flex-col justify-between items-center">
                 <section className="w-3/4 h-1/2 grid grid-cols-3 pl-49 pt-5">
                     <span>About Gutenberg</span>
-                    <span>Terms of Use</span>
+                    <span>Terms of the Use</span>
                     <span>Privacy Policy</span>
                     <span>Message Support</span>
                     <span>User Guide</span>
